@@ -68,6 +68,7 @@ public class DBLogic {
 
 		  }
 	 
+	 // method for depositing amount
 	 public static boolean deposit(double amount) throws ClassNotFoundException, SQLException {
 			
 		
