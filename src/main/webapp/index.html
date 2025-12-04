@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pentagon Space Bank - Welcome</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(to top, #0d47a1, #42a5f5);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      color: white;
+    }
+
+    /* Header */
+    header {
+      position: absolute;
+      top: 30px;
+      text-align: center;
+      animation: fadeInDown 1s ease;
+    }
+
+    header h1 {
+      font-size: 36px;
+      letter-spacing: 1px;
+      font-weight: 600;
+      color: #fff;
+      text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #64b5f6, 0 0 10px #42a5f5; }
+      to { text-shadow: 0 0 15px #90caf9, 0 0 30px #64b5f6; }
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Main Section */
+    .main-container {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+      width: 80%;
+      max-width: 900px;
+      height: 70%;
+      margin-top:40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .block {
+      box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.137);
+      width: 40%;
+      padding: 40px;
+      border-radius: 15px;
+      transition: all 0.3s ease;
+    }
+
+    .block:hover {
+      transform: translateY(-10px);
+    }
+
+    .block h2 {
+      color: #0d47a1;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .block p {
+      color: #444;
+      font-size: 14px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      padding: 14px 30px;
+      border: none;
+      border-radius: 40px;
+      cursor: pointer;
+      font-weight: 500;
+      font-size: 15px;
+      transition: all 0.3s ease;
+    }
+
+    .signup-btn {
+      background: linear-gradient(135deg, #2196f3, #64b5f6);
+      color: white;
+      box-shadow: 0 4px 10px rgba(33, 150, 243, 0.4);
+    }
+
+    .signup-btn:hover {
+      background: linear-gradient(135deg, #1976d2, #42a5f5);
+      transform: scale(1.05);
+    }
+
+    .login-btn {
+      background: linear-gradient(135deg, #66bb6a, #81c784);
+      color: white;
+      box-shadow: 0 4px 10px rgba(102, 187, 106, 0.4);
+    }
+
+    .login-btn:hover {
+      background: linear-gradient(135deg, #43a047, #66bb6a);
+      transform: scale(1.05);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 13px;
+      color: #eee;
+      text-align: center;
+    }
+
+    footer span {
+      color: #fff;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🏦 Pentagon Space Bank</h1>
+  </header>
+
+  <div class="main-container">
+    <div class="block">
+      <h2>New User?</h2>
+      <p>Create your secure account to start your digital banking journey.</p>
+      <button class="btn signup-btn" onclick="window.location.href='signup.jsp'">Sign Up</button>
+    </div>
+
+    <div class="block">
+      <h2>Already a Member?</h2>
+      <p>Access your account and manage your banking activities anytime.</p>
+      <button class="btn login-btn" onclick="window.location.href='login.jsp'">Login</button>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 <span>Pentagon Space Bank</span> | All Rights Reserved
+  </footer>
+
+</body>
+</html>
